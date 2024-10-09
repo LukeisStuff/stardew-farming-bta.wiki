@@ -1,0 +1,1 @@
+Welcome to the Stardew Farming wiki! This documentation covers items and other features the mod adds. To find information on a feature, simply type the feature into the "Pages" search bar.

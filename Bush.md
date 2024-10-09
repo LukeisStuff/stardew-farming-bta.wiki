@@ -24,4 +24,4 @@ When breaking normally, a bush will drop the following crop seeds based on the c
 A bush can be obtained as an item by breaking it with shears.
 
 ### Natural Generation
-Bushes generate as vegetation features on dirt and grass blocks in most biomes. The generate in patches, similar to flowers.
+Bushes generate as vegetation features on dirt and grass blocks in most biomes. They generate in patches, similar to flowers.

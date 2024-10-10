@@ -14,3 +14,6 @@ Strawberries are a persistent crop, meaning when fully grown they are harvested 
 | Health Restored | Heal Rate | Stack Size |
 | --------------- | --------- | ---------- |
 | 2               | 8         | 8          |
+
+### Crafting ingredient
+The strawberry is an ingredient of fruit salad.

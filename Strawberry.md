@@ -16,4 +16,4 @@ Strawberries are a persistent crop, meaning when fully grown they are harvested 
 | 2               | 8         | 8          |
 
 ### Crafting ingredient
-The strawberry is an ingredient of fruit salad.
+A strawberry is an ingredient of fruit salad.

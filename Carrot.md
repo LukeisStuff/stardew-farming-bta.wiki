@@ -9,4 +9,6 @@ Carrots are obtained by harvesting a fully grown carrot crop. Carrot crops only 
 
 ## Usage
 ### Food
-When eaten, the carrot restores 2 health. Health is restored at a rate of 8 ticks per heal.
+| Health Restored | Heal Rate | Stack Size |
+| --------------- | --------- | ---------- |
+| 2               | 8         | 8         |

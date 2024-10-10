@@ -1,4 +1,4 @@
-A **potato** is a food item, healing the player by 2 health when eaten.
+A **potato** is a food item, healing the player by 1 health when eaten.
 
 ## Obtaining
 ### Breaking

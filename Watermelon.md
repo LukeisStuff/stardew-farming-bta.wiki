@@ -8,7 +8,7 @@ Watermelon seeds can be obtained by breaking a [bush](https://github.com/LukeisS
 Watermelons can be found on the overworld surface, generated in patches.
 
 ### Farming
-Watermelons are obtained by breaking the watermelon block once its crop has fully grown.
+Watermelons are obtained by breaking the watermelon block once its crop has fully grown. Watermelon crops only grow in summer.
 
 Watermelons are a block crop, meaning they must be harvested by breaking. Once harvested, the farmland below must be re-tilled in order to plant another crop.
 

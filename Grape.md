@@ -9,7 +9,7 @@ Grapes are obtained by harvesting a fully grown grape crop. Grape crops only gro
 
 Grapes are a persistent crop, meaning when fully grown they are harvested by right-clicking. This will drop a grape, and bring the grape crop down one growth stage, eliminating the need for replanting.
 
-Grapes are a stake crop, meaning they can only be planted on sticks that have been placed on farmland. Right-click on farmland with a stick to place a stake, then right-click with seeds.
+Grapes are a stake crop, meaning they can only grow on stakes. Right-click on farmland with a stick to place a stake, then right-click with seeds.
 
 ## Usage
 ### Food

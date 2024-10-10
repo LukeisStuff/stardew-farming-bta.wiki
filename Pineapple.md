@@ -14,3 +14,6 @@ Pineapples are a persistent crop, meaning when fully grown they are harvested by
 | Health Restored | Heal Rate | Stack Size |
 | --------------- | --------- | ---------- |
 | 4               | 8         | 4          |
+
+### Crafting ingredient
+The strawberry is an ingredient of fruit salad.

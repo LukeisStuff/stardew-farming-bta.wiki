@@ -9,4 +9,6 @@ Blueberries are obtained by harvesting a fully grown blueberry crop. Blueberry c
 
 ## Usage
 ### Food
-When eaten, the blueberry restores 1 health. Health is restored at a rate of 8 ticks per heal.
+| Health Restored | Tick Rate | Stack Size |
+| --------------- | --------- | ---------- |
+| 2               | 8         | 8          |

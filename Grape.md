@@ -11,6 +11,8 @@ Grapes are a persistent crop, meaning when fully grown they are harvested by rig
 
 Grapes are a stake crop, meaning they can only grow on stakes. Right-click on farmland with a stick to place a stake, then right-click with seeds on the stake to plant the crop.
 
+Grape crops are two blocks tall.
+
 ## Usage
 ### Food
 | Health Restored | Heal Rate | Stack Size |

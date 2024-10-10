@@ -7,8 +7,10 @@ Blueberry seeds can be obtained by breaking a [bush](https://github.com/LukeisSt
 ### Farming
 Blueberries are obtained by harvesting a fully grown blueberry crop. Blueberry crops only grow in spring.
 
+Blueberries are a persistent crop, meaning when fully grown they are harvested by right-clicking. This will drop a blueberry, and bring the blueberry crop down one growth stage, eliminating the need for replanting.
+
 ## Usage
 ### Food
 | Health Restored | Tick Rate | Stack Size |
 | --------------- | --------- | ---------- |
-| 2               | 8         | 8          |
+| 1               | 8         | 16          |

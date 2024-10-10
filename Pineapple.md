@@ -16,4 +16,4 @@ Pineapples are a persistent crop, meaning when fully grown they are harvested by
 | 4               | 8         | 4          |
 
 ### Crafting ingredient
-The pineapple is an ingredient of fruit salad.
+A pineapple is an ingredient of fruit salad.

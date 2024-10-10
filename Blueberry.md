@@ -11,4 +11,6 @@ Blueberries are a persistent crop, meaning when fully grown they are harvested b
 
 ## Usage
 ### Food
-v
+| Health Restored | Heal Rate | Stack Size |
+| --------------- | --------- | ---------- |
+| 1               | 8         | 16         |

@@ -14,3 +14,6 @@ Blueberries are a persistent crop, meaning when fully grown they are harvested b
 | Health Restored | Heal Rate | Stack Size |
 | --------------- | --------- | ---------- |
 | 1               | 8         | 16         |
+
+### Crafting ingredient
+A pineapple is an ingredient of fruit salad.

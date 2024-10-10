@@ -14,4 +14,4 @@ Watermelons are a block crop, meaning they must be harvested by breaking. Once h
 
 ## Usage
 ### Crafting ingredient
-Watermelon cannot be eaten directly. Instead, watermelon is a required ingredient to make fruit salad.
+Watermelon cannot be eaten directly. Instead, watermelon is an ingredient of fruit salad.

@@ -11,4 +11,6 @@ Carrots are obtained by harvesting a fully grown carrot crop. Carrot crops only 
 ### Food
 | Health Restored | Heal Rate | Stack Size |
 | --------------- | --------- | ---------- |
-| 2               | 8         | 8         |
+| 2               | 8         | 8          |
+
+A carrot can be used to craft vegetable stew.
